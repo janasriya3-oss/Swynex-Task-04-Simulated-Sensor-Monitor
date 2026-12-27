@@ -1,0 +1,47 @@
+{
+  "description": "Synthetic validation test inputs. Normal case is based on supplied practice-data; missing and constraint cases are clearly synthetic.",
+  "cases": [
+    {
+      "test_id": "T01",
+      "test_case": "Normal input",
+      "input": [
+        {
+          "sample_id": "SAMPLE-0001",
+          "timestamp": "2026-01-01T08:00:00Z",
+          "sensor": "voltage",
+          "value": 42,
+          "threshold": 60,
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "test_id": "T02",
+      "test_case": "Missing or empty input",
+      "input": [
+        {
+          "sample_id": "SYN-T02",
+          "timestamp": "2026-01-02T08:00:00Z",
+          "sensor": "voltage",
+          "value": null,
+          "threshold": 60,
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "test_id": "T03",
+      "test_case": "Constraint violation",
+      "input": [
+        {
+          "sample_id": "SYN-T03",
+          "timestamp": "2026-01-02T09:00:00Z",
+          "sensor": "voltage",
+          "value": -5,
+          "threshold": 60,
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

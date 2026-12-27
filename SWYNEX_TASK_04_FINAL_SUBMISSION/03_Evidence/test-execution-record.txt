@@ -1,0 +1,14 @@
+TEST EXECUTION RECORD
+Project: Simulated Sensor Monitor - Task 04
+Environment: Local Python execution in a sandbox
+Execution date (UTC): 2026-12-26T16:26:53.908763+00:00
+Command exit code: 0
+Evidence source: actual console output captured in ../02_Test_Execution/execution-log.txt
+
+Dataset records checked: 24
+Dataset invalid records: 0
+DATASET: Supplied practice-data.csv (24 records) => PASS | 24 records checked; 0 invalid record(s)
+T01: Normal input => PASS | Valid record accepted
+T02: Missing or empty input => PASS | Missing value rejected: value: missing or empty
+T03: Constraint violation => PASS | Negative value rejected: value: must be non-negative
+Results written to: execution-results.csv

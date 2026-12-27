@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept valid input,Valid record accepted,PASS,Run log: execution-log.txt; input: test-input.json
+T02,Missing or empty input,Reject invalid input,Missing value rejected: value: missing or empty,PASS,Run log: execution-log.txt; input: test-input.json
+T03,Constraint violation,Reject invalid input,Negative value rejected: value: must be non-negative,PASS,Run log: execution-log.txt; input: test-input.json
